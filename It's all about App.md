@@ -1,4 +1,3 @@
-# It's all about App
 彼得潘獨家整理，關於App的一切，都在這裡...It's all about App! 
 ## iDevice和iOS相關資訊
 標題  |  簡介
