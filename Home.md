@@ -1,0 +1,14 @@
+# It's all about App
+彼得潘獨家整理，關於App的一切，都在這裡...It's all about App! 
+## iDevice和iOS相關資訊
+標題  |  簡介
+---- | ----
+[iOS版本比例](https://developer.apple.com/support/appstore) | Apple官方統計的iOS版本比例
+[iDevice wiki](http://en.wikipedia.org/wiki/List_of_iOS_devices) | 關於各種iDevice的詳盡規格整理和比較
+
+## 神乎奇技的Xcode密技
+標題  |  簡介
+---- | ----
+[啟動Developer Mode，從逢啟動App必輸入密碼的泥沼逃脫](https://medium.com/@apppeterpan/developer-mode-app-c8251d37e723) | 啟動Xcode的Developer Mode，從逢啟動App必輸入密碼的泥沼逃脫
+
+
