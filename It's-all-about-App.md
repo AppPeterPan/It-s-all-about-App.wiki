@@ -10,4 +10,7 @@
 ---- | ----
 [啟動Developer Mode，從逢啟動App必輸入密碼的泥沼逃脫](https://medium.com/@apppeterpan/developer-mode-app-c8251d37e723) | 啟動Xcode的Developer Mode，從逢啟動App必輸入密碼的泥沼逃脫
 
-
+## Facebook
+標題  |  簡介
+---- | ----
+[Graph API Explorer](https://developers.facebook.com/tools/explorer) | Facebook API線上測試
