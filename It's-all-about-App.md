@@ -14,3 +14,12 @@
 標題  |  簡介
 ---- | ----
 [Graph API Explorer](https://developers.facebook.com/tools/explorer) | Facebook API線上測試
+
+## Book
+#### Swift
+標題  |  簡介
+---- | ----
+[Swift for Absolute Beginners](http://www.apress.com/9781484208878) | 適合任何人的Swift程式學習入門書
+
+
+
