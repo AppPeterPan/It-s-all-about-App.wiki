@@ -26,3 +26,7 @@
 ---- | ----
 [Ray Wenderlich - tutorials for developers & games](http://www.raywenderlich.com) | App開發教學網站，包含文章和影片，每週更新
 
+## 動畫效果
+標題  |  簡介
+---- | ----
+[MarqueeLabel](https://github.com/cbpowell/MarqueeLabel) | 跑馬燈效果的label
