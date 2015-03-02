@@ -37,5 +37,7 @@
 ---- | ----
 [JSQMessagesViewController](https://github.com/jessesquires/JSQMessagesViewController) | 
 [Atlas](https://atlas.layer.com) | 
-
-
+#### 聊天實例App
+標題  |  簡介
+---- | ----
+[firechat-ios](https://github.com/firebase/firechat-ios) | 
