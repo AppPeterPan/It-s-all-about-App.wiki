@@ -31,7 +31,7 @@
 ---- | ----
 [MarqueeLabel](https://github.com/cbpowell/MarqueeLabel) | 跑馬燈效果的label
 
-## 通訊聊天功能 ( 無語音和視訊)
+## 通訊聊天功能
 #### UI
 標題  |  簡介
 ---- | ----
