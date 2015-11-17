@@ -63,3 +63,11 @@
 標題  |  簡介
 ---- | ----
 [Swift Algorithms & Data Structures](http://waynewbishop.com/swift/) | 以swift講解Algorithm & Data Structure
+
+## newsletter
+標題  |  簡介
+---- | ----
+[iOS Dev Weekly][https://iosdevweekly.com]|
+[This Week in Swift](https://swiftnews.curated.co) | 
+[Swiftweekly](http://swiftweekly.com) | 
+
