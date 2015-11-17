@@ -67,7 +67,7 @@
 ## newsletter
 標題  |  簡介
 ---- | ----
-[iOS Dev Weekly][https://iosdevweekly.com]|
+[iOS Dev Weekly](https://iosdevweekly.com)|
 [This Week in Swift](https://swiftnews.curated.co) | 
 [Swiftweekly](http://swiftweekly.com) | 
 
