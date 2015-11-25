@@ -74,4 +74,4 @@
 ## Tool
 標題  |  簡介
 ---- | ----
-[Camtasia(https://www.techsmith.com/camtasia.html)] |  Screen Recording & Video Editing
+[Camtasia](https://www.techsmith.com/camtasia.html)|  Screen Recording & Video Editing
